@@ -1,0 +1,57 @@
+# Build / CMake
+/build/
+/build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+Makefile
+compile_commands.json
+install_manifest.txt
+Testing/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual env
+.venv/
+venv/
+env/
+
+# GNU Radio / GRC generated
+*.grc.backup*
+*.grc.xml
+*.block.yml.bak
+
+# Logs / runtime artifacts
+*.log
+*.tmp
+*.swp
+*.swo
+*~
+beacon_decoded.txt
+all_packets.txt
+parus_telemetry.log
+
+# Platform / binaries in driver
+driver/*.dll
+driver/*.dylib
+driver/*.so
+driver/*.so.*
+
+# IDE / editor
+.idea/
+.vscode/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
